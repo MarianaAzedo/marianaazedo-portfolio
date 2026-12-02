@@ -7,7 +7,7 @@
 <meta name="description" content="Senior Product Designer. I design AI agents and complex service flows people can actually finish: Salesforce Agentforce, chatbot UX, B2B workflows and design systems.">
 <meta property="og:title" content="Mariana Azedo — Senior Product Designer">
 <meta property="og:description" content="I design AI agents and complex service flows people can actually finish. Case studies and a live spec in code.">
-<meta property="og:image" content="https://marianaazedo.github.io/marianaazedo-portfolio/img/af-spec-code.png">
+<meta property="og:image" content="https://marianaazedo.github.io/marianaazedo-portfolio/img/af-spec-code.jpg">
 <meta property="og:url" content="https://marianaazedo.github.io/marianaazedo-portfolio/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -200,6 +200,19 @@ footer .links{display:flex;flex-direction:column;gap:8px;font-size:17px}
 .phone figcaption{font-size:14px;color:var(--muted);line-height:1.4}
 .phone figcaption .label{display:block;color:var(--accent);margin-bottom:2px}
 @media (max-width:860px){.phones{grid-template-columns:repeat(2,1fr)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cta{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-family:var(--display);font-weight:600;font-size:15px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.cta:hover{border-color:var(--ink);color:var(--ink)}
+.cta.primary{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.cta.primary:hover{filter:brightness(1.08);color:var(--paper)}
+.spec-shot{margin-top:24px}
+.spec-shot img{border-radius:16px}
+.try-list{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.try-list li{border-top:2px solid var(--accent);padding-top:12px;display:flex;flex-direction:column;gap:4px}
+.try-list b{font-family:var(--display);font-weight:600}
+.try-list span{font-size:15px;color:var(--muted)}
+@media (max-width:860px){.try-list{grid-template-columns:1fr}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 /* figures */
 .shot{margin:0;display:flex;flex-direction:column;gap:10px}
 .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
@@ -296,7 +309,7 @@ footer .links{display:flex;flex-direction:column;gap:8px;font-size:17px}
           <span class="chip">B2B workflows</span>
           <span class="chip">Design systems</span>
           <span class="chip">Salesforce</span>
-          <a class="chip" href="https://marianaazedo.github.io/agent-chat-spec/" style="text-decoration:none">Spec in code ↗</a>
+          <a class="chip" href="https://marianaazedo.github.io/agent-chat-spec/" style="text-decoration:none" target="_blank" rel="noopener">Spec in code ↗<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
 
@@ -446,10 +459,20 @@ footer .links{display:flex;flex-direction:column;gap:8px;font-size:17px}
         </div>
 
         <div class="block" id="spec-in-code">
-          <h3>See it in code</h3>
-          <div class="prose" style="margin-bottom:20px"><p>To show how I hand off AI agent work, I rebuilt these patterns as a spec engineers can ship: a Storybook built with AI coding tools, on a fictional brand. It covers the entry menu, message states, streaming, clarifying questions and the case handoff, plus journeys you can try yourself: paying a bill, submitting a meter reading (with three attempts, then a way out) and a high bill. When a customer asks the wrong assistant, it offers to hand over and carries the question across, so they never repeat themselves. Everything is checked for keyboard, screen-reader and contrast in light and dark themes. A Decisions page explains each choice and the real constraint behind it.</p></div>
-          <figure class="shot"><a href="https://marianaazedo.github.io/agent-chat-spec/" style="display:block"><img src="img/af-spec-code.png" alt="The Lumen Plans chat open over a sample energy website, ending with a case number and a Copy button" loading="lazy"></a><figcaption>Lumen Energy: a fictional brand. The flow plays from the first question to the case handoff.</figcaption></figure>
-          <p style="margin-top:16px;display:flex;gap:20px;flex-wrap:wrap;font-family:var(--mono);font-size:14px"><a href="https://marianaazedo.github.io/agent-chat-spec/">Open the Storybook →</a><a href="https://marianaazedo.github.io/agent-chat-spec/?path=/docs/decisions--docs">Read the decisions →</a><a href="https://github.com/MarianaAzedo/agent-chat-spec">View the code on GitHub →</a></p>
+          <p class="label">Live demo</p>
+          <h3 style="margin-top:6px">Try the agent yourself</h3>
+          <div class="prose" style="margin-top:12px"><p>I rebuilt these patterns as a working spec engineers can ship: a Storybook built with AI coding tools, on a fictional brand. Open the chat and talk to it.</p></div>
+          <div class="cta-row">
+            <a class="cta primary" href="https://marianaazedo.github.io/agent-chat-spec/?path=/story/chat-flow--try-it-yourself" target="_blank" rel="noopener">Try the live demo <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="cta" href="https://marianaazedo.github.io/agent-chat-spec/?path=/docs/decisions--docs" target="_blank" rel="noopener">Read the 17 decisions <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="cta" href="https://github.com/MarianaAzedo/agent-chat-spec" target="_blank" rel="noopener">View the code <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <figure class="shot spec-shot"><a href="https://marianaazedo.github.io/agent-chat-spec/?path=/story/chat-flow--try-it-yourself" aria-label="Open the live demo (opens in a new tab)" target="_blank" rel="noopener"><img src="img/af-spec-code.jpg" alt="The Lumen Plans chat open over a sample energy website, ending with a case number and a Copy button" loading="lazy" width="2560" height="1600"><span class="sr-only"> (opens in a new tab)</span></a><figcaption>Lumen Energy is a fictional brand. The constraints behind it are real.</figcaption></figure>
+          <ul class="try-list">
+            <li><b>Pay a bill</b><span>A bill card with a “Click to pay” action. No card details in the chat.</span></li>
+            <li><b>Submit a meter reading</b><span>Validation in plain words, three attempts, then a way out.</span></li>
+            <li><b>Ask the wrong assistant</b><span>It offers to hand over and carries your question across.</span></li>
+          </ul>
         </div>
 
         <div class="block">
@@ -936,8 +959,8 @@ footer .links{display:flex;flex-direction:column;gap:8px;font-size:17px}
       <h2 style="margin-top:14px">Let’s talk about the agent you’re building.</h2>
     </div>
     <div class="links">
-      <a href="https://www.linkedin.com/in/mariana-azedo/">LinkedIn: linkedin.com/in/mariana-azedo</a>
-      <a href="https://github.com/MarianaAzedo">GitHub: github.com/MarianaAzedo</a>
+      <a href="https://www.linkedin.com/in/mariana-azedo/" target="_blank" rel="noopener">LinkedIn: linkedin.com/in/mariana-azedo<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://github.com/MarianaAzedo" target="_blank" rel="noopener">GitHub: github.com/MarianaAzedo<span class="sr-only"> (opens in a new tab)</span></a>
     </div>
   </div>
 </footer>
